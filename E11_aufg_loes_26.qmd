@@ -13,17 +13,25 @@ Konkret:
 
 ## Aufgaben
 
-1.  Arbeiten Sie mit dem Modell mit der metrischen unabhängigen Variable von letzter Woche. Greifen Sie auf Elemente des lm-Objekts zu.
+### Aufgabe 1: Zugriff auf das lm-Objekt
+
+Arbeiten Sie mit dem Modell mit der metrischen unabhängigen Variable von letzter Woche. Greifen Sie auf Elemente des lm-Objekts zu.
 
     a.  Erstellen Sie einen Plot mit der Vorhersagewerte für y auf der x-Achse und den Residuen des Modells auf der y-Achse (Tukey-Anscombe-Plot). Wie ist dieser Plot zu interpretieren?
 
     b.  Plotten Sie die unabhängige Variable gegen die abhängige Variable (nutzen Sie dazu auch die Elemente des lm-Objekts). Ergänzen Sie dann bei dieser zweiten Darstellung die Regressionsgerade mittels `abline()`.
+    
+### Aufgabe 2: Faktoren im Regressionsmodell
 
-2.  R integriert kategoriale Variablen im Regressionsmodell als Dummy-Variablen (0-1 kodierte Variablen). Fügen Sie dem Datensatz die benötigten Dummy-Variablen für eine Variable an. Wie viele Dummy-Variablen benötigen Sie?
+R integriert kategoriale Variablen im Regressionsmodell als Dummy-Variablen (0-1 kodierte Variablen). Fügen Sie dem Datensatz die benötigten Dummy-Variablen für eine Variable an. Wie viele Dummy-Variablen benötigen Sie?
 
-3.  Interpretieren Sie einen der p-Werte in Ihrem Modell (lesen Sie ggf. in Diaz-Bone 2023 nach) und halten Sie die Interpretation schriftlich fest.
+### Aufgabe 3: Inferenzstatistische Interpretation der Modelle
 
-4.  Repetition: Notieren Sie, welche Datenarten mit welchen bivariaten Plots dargestellt werden können (konsultieren Sie die Lösungen und Inputs von Woche 8). Prüfen Sie die Plots aus Woche 10 dahingehend und auf Ihre Aussagekraft. Begründen Sie jeweils Ihre Wahl und korrigieren Sie sie, falls nötig. Reichen Sie die Plots von Woche 10 nochmals ein.
+Interpretieren Sie einen der p-Werte in Ihrem Modell (lesen Sie ggf. in Diaz-Bone 2023 nach) und halten Sie die Interpretation schriftlich fest.
+
+### Aufgabe 4: Repetition bivariaten Plots
+
+Notieren Sie, welche Datenarten mit welchen bivariaten Plots dargestellt werden können (konsultieren Sie die Lösungen und Inputs von Woche 8). Prüfen Sie die Plots aus Woche 10 dahingehend und auf Ihre Aussagekraft. Begründen Sie jeweils Ihre Wahl und korrigieren Sie sie, falls nötig. Reichen Sie die Plots von Woche 10 nochmals ein.
 
 *Reflexion (bitte betiteln Sie diesen Abschnitt auch mit "Reflexion" in Ihrem Markdown-Dokument!)*
 
@@ -39,13 +47,13 @@ source(file = "C:/Users/BisangL/Documents/c_fuer_quarto/skripts/datenaufbereitun
 ```
 
 ```{r}
-#Modelle wiederherstellen
+# Modelle wiederherstellen
 lm.met <- lm(eduyrs ~ agea, data = d.ch.k)
 lm.bin <- lm(wkhtot ~ gndr, data = d.ch.k)
 lm.ord <- lm(wkhtot ~ edlvdch_zf, data = d.ch.k)
 ```
 
-1.  Zugriff auf das lm-Objekt
+### Aufgabe 1: Zugriff auf das lm-Objekt
 
     a.  Tukey-Anscombe-Plot mit Interpretation
 
@@ -100,7 +108,7 @@ knitr::include_graphics("Bilder/Modelle.jpg")
 ```
 :::
 
-2.  Faktoren im Regressionsmodell
+### Aufgabe 2: Faktoren im Regressionsmodell
 
 Die anderen beiden Modelle enthalten keine metrische X-Variable, sondern binomiale und ordinale Variablen. Dies ist in der Interpretation zu berücksichtigen:
 
@@ -173,7 +181,7 @@ summary(lm.ord.2)
 
 Dadurch sind die Koeffizienten inhaltlich interpretierbar. Konkret führt der Wechsel vom ersten (Referenzkategorie, Primar) auf das vierte Bildungsniveau (Tertiär) dazu, dass die Wochenarbeitsstunden abnehmen.
 
-3.  Inferenzstatistische Interpretation der Modelle
+### Aufgabe 3: Inferenzstatistische Interpretation der Modelle
 
 ```{r}
 summary(lm.met)
@@ -273,4 +281,6 @@ Es handelt sich beim p-Wert um die Fläche unter der Dichtekurve für den Bereic
 
 Die Standardfehler der Koeffizienten (*Std.Error*) beschreiben die durchschnittliche Abweichung der Koeffizienten, da diese auf Stichprobendaten beruhen. Würden wir mit einer neuen Stichprobe einen neuen Wert berechnen, dann würde dieser Wert im Durchschnitt um den Standardfehler abweichen.
 
-4.  ...
+### Aufgabe 4: Repetition bivariaten Plots  
+
+...
