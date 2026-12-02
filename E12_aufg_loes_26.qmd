@@ -4,7 +4,7 @@ editor:
     wrap: 72
 ---
 
-# Woche 12 {.unnumbered}
+# Exkurs {.unnumbered}
 
 *Grafiken mit ggplot*
 
@@ -21,11 +21,11 @@ verstehen.
 
 Die Lernziele:
 
--   Sie erläutern, wie Code zur Erstellung von Plots mit ggplot
-aufgebaut ist.
--   Sie erstellen Plots mit ggplot2 und erweitern diese Grafiken auf
-unterschiedliche Art und Weise.
--   Sie nennen die Vorteile von ggplot2 gegenüber Base R betreffend
+- Sie erläutern, wie Code zur Erstellung von Plots mit ggplot aufgebaut
+  ist.
+- Sie erstellen Plots mit ggplot2 und erweitern diese Grafiken auf
+  unterschiedliche Art und Weise.
+- Sie nennen die Vorteile von ggplot2 gegenüber Base R betreffend
 
 ## Aufgaben
 
@@ -41,7 +41,7 @@ Graphics](https://link.springer.com/book/10.1007/0-387-28695-0)) in
 "Layers" aufgebaut. Die Komponenten sind:
 
 | Element | Inhalt |
-|-------------------------|-----------------------------------------------|
+|----|----|
 | Daten | Datensatz |
 | "Aesthetics" | Welche Variablen werden visualisiert (mittels Achsen, Farben, Grössen, Farbintensität...)? |
 | Skalen | von... bis..., Skalenniveau... |
@@ -79,31 +79,31 @@ d.g <- d.ch.k %>%
 :::
 
 1.  Bauen Sie die "Endversion" Ihres Histogramms von Aufgabe 1, Woche 8
-mit der `ggplot()`-Funktion nach.
+    mit der `ggplot()`-Funktion nach.
 
 <!-- -->
 
 a.  Kommentieren Sie, wie die Argumente von Base R in ggplot heissen und
-wie Sie diese spezifizieren müssen.
+    wie Sie diese spezifizieren müssen.
 b.  Machen Sie daraus für männliche und weibliche Befragte je ein Plot
-(Hinweis: `facet_grid()`).
+    (Hinweis: `facet_grid()`).
 
 <!-- -->
 
 2.  Bauen Sie die *sinnvollen* "Endversionen" Ihrer bivariaten Grafiken
-von Aufgaben 5 und 6, Woche 8 mit der `ggplot()`-Funktion nach.
-Nehmen Sie jeweils noch eine zusätzliche Variable mit auf. Nutzen
-Sie dafür die Farbgebung, Farbintensität, Punkteart und -grösse oder
--- wie in Aufgabe 1 -- die Möglichkeit, mehrere Plots nebeneinander
-zu erstellen.
+    von Aufgaben 5 und 6, Woche 8 mit der `ggplot()`-Funktion nach.
+    Nehmen Sie jeweils noch eine zusätzliche Variable mit auf. Nutzen
+    Sie dafür die Farbgebung, Farbintensität, Punkteart und -grösse oder
+    -- wie in Aufgabe 1 -- die Möglichkeit, mehrere Plots nebeneinander
+    zu erstellen.
 
 *Reflexion (bitte betiteln Sie diesen Abschnitt auch mit "Reflexion" in
 Ihrem Markdown-Dokument!)*
 
 Bitte reflektieren Sie und halten stichpunktartig fest:
 
--   Was ist Ihnen klar geworden?
--   Wo sind Sie noch unsicher? Was hat noch nicht geklappt?
+- Was ist Ihnen klar geworden?
+- Wo sind Sie noch unsicher? Was hat noch nicht geklappt?
 
 ## Lösungen
 
@@ -122,10 +122,10 @@ ggplot(data = d.ch.k, mapping = aes(x = wkhtot)) +
 ```
 
 a.  Kommentieren Sie, wie die Argumente von Base R in ggplot heissen und
-wie Sie diese spezifizieren müssen.
+    wie Sie diese spezifizieren müssen.
 
 | Argument Base R | Argument ggplot | Spezifikation |
-|-------------------|--------------------|----------------------------------------------------|
+|----|----|----|
 | `x =` | x = | darzustellende Variable, in aes() |
 | `breaks =` | bins = | Anzahl Balken, nicht in aes() |
 | `col =` | fill = | Balkenfarbe (Füllung), variablenunabhängig, sonst in aes()! |
@@ -135,11 +135,10 @@ wie Sie diese spezifizieren müssen.
 
 b.  Plot für männliche und weibliche Befragte
 
-...die Grafik lässt sich mit ggplot einfach nach Geschlecht
-aufteilen, was mit Base R umständlicher ist (siehe Lösungen Woche
-8):
+...die Grafik lässt sich mit ggplot einfach nach Geschlecht aufteilen,
+was mit Base R umständlicher ist (siehe Lösungen Woche 8):
 
-```{r} 
+```{r}
 ggplot(data = d.ch.k, mapping = aes(x = wkhtot)) +   
   geom_histogram(bins = 50, fill = "blue") +   
   xlab("Wochenarbeitsstunden") +   
@@ -153,9 +152,11 @@ ggplot(data = d.ch.k, mapping = aes(x = wkhtot)) +
 
 <!-- -->
 
-2. *Sinnvollen* "Endversionen" bivariate Grafiken (Aufgaben 5 und 6, Woche 8)
+2.  *Sinnvollen* "Endversionen" bivariate Grafiken (Aufgaben 5 und 6,
+    Woche 8)
 
 Boxplot mit zusätzlicher Variable fineqpy_zf
+
 ```{r}
 ggplot(data = d.ch.k, mapping = aes(x = gndr, y = wkhtot)) +   
   geom_boxplot() +   
@@ -166,9 +167,12 @@ ggplot(data = d.ch.k, mapping = aes(x = gndr, y = wkhtot)) +
   facet_grid(.~fineqpy_zf)
 ```
 
-Männer, die mehr als 42 Stunden die Woche arbeiten, sprechen sich in der Tendenz eher gegen gleiche Bezahlung aus. Ansonsten unterscheiden sich die Verteilungen der Wochenarbeitsstunden nach Geschlecht nicht stark.
+Männer, die mehr als 42 Stunden die Woche arbeiten, sprechen sich in der
+Tendenz eher gegen gleiche Bezahlung aus. Ansonsten unterscheiden sich
+die Verteilungen der Wochenarbeitsstunden nach Geschlecht nicht stark.
 
 Streudiagramm mit zusätzlicher Variable gndr
+
 ```{r}
 ggplot(data = d.ch.k, mapping = aes(x = agea, y = eduyrs, col = gndr)) +   
   geom_jitter(width = 0.5, height = 0.5, alpha = 0.5) +  
@@ -180,4 +184,9 @@ ggplot(data = d.ch.k, mapping = aes(x = agea, y = eduyrs, col = gndr)) +
   scale_color_manual(values = c("blue", "red"), breaks = c("m", "w"), labels = c("männlich", "weiblich")) +
   theme_bw()
 ```
-Visuell ist kein Unterschied erkennbar: Männer und Frauen sind ähnlich verteilt. Allerdings unterscheiden sich die Regressionsgeraden: Die Bildungsjahre nehmen mit zunehmendem Alter stärker ab als bei Männern. Das macht Sinn, weil Frauen früher weniger Bildungsjahre zugestanden wurden als Männern.
+
+Visuell ist kein Unterschied erkennbar: Männer und Frauen sind ähnlich
+verteilt. Allerdings unterscheiden sich die Regressionsgeraden: Die
+Bildungsjahre nehmen mit zunehmendem Alter stärker ab als bei Männern.
+Das macht Sinn, weil Frauen früher weniger Bildungsjahre zugestanden
+wurden als Männern.
