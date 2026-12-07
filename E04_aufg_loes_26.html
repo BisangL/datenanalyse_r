@@ -252,7 +252,7 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./E11_aufg_26.html" class="sidebar-item-text sidebar-link">
+  <a href="./E11_aufg_loes_26.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Woche 11</span></a>
   </div>
 </li>
@@ -334,7 +334,7 @@ window.Quarto = {
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>v.bild[<span class="dv">5</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 2</code></pre>
+<pre><code>[1] 4</code></pre>
 </div>
 </div>
 <p>Greifen wir auf das fünfte Element eines Vektors von 11 bis 20 zu, ist das “Ergebnis” 15:</p>
@@ -349,8 +349,8 @@ window.Quarto = {
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>d.pol[<span class="dv">1</span>, ]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>  v.id    v.pol  v.strom v.wasser   v.eink v.wohn pol.r
-1    1 6.337547 7270.481 277.4352 98785.38  stadt     6</code></pre>
+<pre><code>  v.id    v.pol v.strom v.wasser   v.eink v.wohn pol.r
+1    1 8.245304 8469.11 295.7564 77368.08  stadt     8</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>d.pol[, <span class="dv">1</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -363,7 +363,7 @@ window.Quarto = {
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>d.pol[<span class="dv">1</span>, <span class="dv">2</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 6.337547</code></pre>
+<pre><code>[1] 8.245304</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>d.pol[<span class="dv">2</span>, <span class="dv">1</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -371,40 +371,40 @@ window.Quarto = {
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>d.pol[<span class="dv">1</span>, ]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>  v.id    v.pol  v.strom v.wasser   v.eink v.wohn pol.r
-1    1 6.337547 7270.481 277.4352 98785.38  stadt     6</code></pre>
+<pre><code>  v.id    v.pol v.strom v.wasser   v.eink v.wohn pol.r
+1    1 8.245304 8469.11 295.7564 77368.08  stadt     8</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>d.pol[, <span class="dv">4</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>  [1] 277.4352 336.6425 327.3209 292.5758 301.3168 272.9919 323.6751 260.4118
-  [9] 343.3967 298.2191 316.8199 347.6912 235.0288 273.5098 325.7226 281.6768
- [17] 279.3687 316.7013 284.6090 313.0084 261.0560 308.0498 287.8615 292.4135
- [25] 316.8354 324.7519 256.9270 302.8273 185.3571 319.7736 247.6084 342.2172
- [33] 269.9453 295.6809 247.1216 274.4169 307.0048 322.3511 315.8966 328.4963
- [41] 307.8370 271.7239 309.8372 292.9535 290.6190 292.1793 285.4609 279.3519
- [49] 291.3574 283.1395 304.9281 261.6528 338.6017 286.5564 245.4900 293.7174
- [57] 311.8682 250.0985 311.2851 271.6188 310.9811 258.5695 307.3759 270.0353
- [65] 288.2172 270.3972 339.8027 273.3703 256.7971 320.1342 270.7630 344.2769
- [73] 259.1802 350.6517 314.5275 293.1513 262.7427 308.4222 247.8804 311.2812
- [81] 304.1141 348.0681 247.1693 341.8265 278.4121 306.0723 250.6743 264.7628
- [89] 341.5098 332.3486 316.1548 282.7322 306.8875 323.6378 325.9646 287.3742
- [97] 255.3353 310.0795 279.1181 296.5068</code></pre>
+<pre><code>  [1] 295.7564 340.9912 271.6235 311.5574 340.1163 236.2727 320.0067 297.5178
+  [9] 301.4679 329.5919 232.0691 291.5258 256.3646 305.7143 328.9383 300.3004
+ [17] 319.4965 324.6127 233.8855 297.6669 290.5460 298.6378 290.6046 273.3024
+ [25] 285.0995 289.6838 266.4218 264.6200 245.1280 304.8741 313.2915 299.0000
+ [33] 286.9171 295.7669 332.6331 308.4124 296.3737 300.7894 276.8988 316.9298
+ [41] 230.9079 314.7832 240.3004 309.1481 276.2054 309.9167 302.0957 263.3276
+ [49] 328.0491 274.9275 308.2937 322.6524 327.2044 311.8312 313.3949 293.1092
+ [57] 275.5114 340.6462 305.9945 298.8813 311.1427 290.3012 282.7941 286.5323
+ [65] 340.7837 261.6017 282.4921 330.9901 328.9433 307.6322 284.3604 302.7100
+ [73] 284.5959 266.2321 300.6332 273.6005 276.4181 275.6548 318.9656 276.7104
+ [81] 288.8829 259.9777 309.1329 318.7482 267.9636 319.6878 280.5843 272.8574
+ [89] 288.5570 308.1573 322.1527 244.5028 316.6917 273.0708 262.9229 302.3566
+ [97] 279.8748 348.9986 245.2917 265.3101</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>d.pol[, <span class="st">"v.pol"</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>  [1] 6.337547 6.442058 4.690021 4.344332 3.548370 5.719007 1.688129 4.178996
-  [9] 6.075151 3.346075 3.548897 9.174790 7.334076 3.136058 4.073726 1.605187
- [17] 9.886002 6.919434 8.458761 2.016817 1.249157 9.758399 8.279913 6.753175
- [25] 6.500089 7.767131 2.798232 8.498729 9.382581 5.185588 8.357950 6.099702
- [33] 4.817192 2.574116 3.330234 2.320454 7.004698 3.885346 7.773590 3.495286
- [41] 8.417840 4.569669 9.452824 4.361334 9.791959 9.343002 8.079719 2.791356
- [49] 2.398180 6.591086 7.543721 6.659631 6.946249 1.263214 3.521518 4.336129
- [57] 7.115186 2.769393 1.560154 1.268455 9.826487 8.340201 4.934601 5.670898
- [65] 3.023331 7.530804 7.090333 3.152974 1.342335 5.906653 8.127858 6.430487
- [73] 3.935512 4.023025 2.873609 6.687050 3.635868 4.812856 5.503381 8.136192
- [81] 2.862663 6.695335 5.061184 7.682198 7.813989 9.602774 5.792883 3.405330
- [89] 1.047306 5.523578 1.622437 2.411612 7.214990 1.434409 1.422880 9.239938
- [97] 5.460317 8.810726 3.044343 4.853428</code></pre>
+<pre><code>  [1] 8.245304 8.208754 9.471087 9.189539 6.492667 8.649156 2.858067 5.941938
+  [9] 1.208721 9.449734 5.798270 1.327575 6.414187 3.313367 6.001427 6.948382
+ [17] 4.540752 1.511285 6.257980 2.154715 2.415956 6.327424 7.549452 7.624054
+ [25] 8.354745 9.402875 7.972098 3.225058 2.651500 5.142050 4.950085 4.591997
+ [33] 2.719695 4.471699 9.537409 8.329529 9.970807 6.749388 6.933195 5.472854
+ [41] 7.107282 2.988578 8.215436 2.342030 5.300046 8.181585 7.803791 4.777323
+ [49] 6.802544 6.389714 2.011006 7.466102 8.395653 1.968892 3.173836 8.179436
+ [57] 3.955015 1.044238 9.176543 5.201488 4.059781 4.681664 5.646360 2.939094
+ [65] 9.494317 2.617961 7.755223 2.360701 7.433687 9.854231 8.969454 4.081617
+ [73] 7.906095 3.390282 7.990695 8.177142 7.609670 5.463931 2.246246 5.487043
+ [81] 8.644221 4.413547 7.723893 3.240584 5.033390 4.680058 1.389886 8.917072
+ [89] 1.008507 4.390975 5.337079 3.737794 4.980902 8.520285 3.900714 1.885257
+ [97] 5.058885 6.854914 9.909766 1.546697</code></pre>
 </div>
 </div>
 <p>Die Logik können wir erweitern und mit bereits bekannten Funktionen kombinieren:</p>
@@ -412,16 +412,16 @@ window.Quarto = {
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>d.pol[<span class="dv">1</span><span class="sc">:</span><span class="dv">10</span>, <span class="fu">c</span>(<span class="dv">3</span>, <span class="dv">4</span>)]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>    v.strom v.wasser
-1  7270.481 277.4352
-2  6578.921 336.6425
-3  7738.620 327.3209
-4  6586.930 292.5758
-5  7311.817 301.3168
-6  7602.795 272.9919
-7  7741.326 323.6751
-8  7970.669 260.4118
-9  7514.516 343.3967
-10 8207.465 298.2191</code></pre>
+1  8469.110 295.7564
+2  7881.659 340.9912
+3  7021.773 271.6235
+4  7365.303 311.5574
+5  6993.901 340.1163
+6  7697.022 236.2727
+7  6951.532 320.0067
+8  7061.975 297.5178
+9  7609.572 301.4679
+10 7271.871 329.5919</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">colnames</span>(d.pol)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -430,8 +430,8 @@ window.Quarto = {
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>d.pol[<span class="fu">c</span>(<span class="dv">4</span>, <span class="dv">5</span>), <span class="fu">c</span>(<span class="st">"v.pol"</span>, <span class="st">"v.eink"</span>)]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>     v.pol   v.eink
-4 4.344332 88052.14
-5 3.548370 96624.46</code></pre>
+4 9.189539 58303.53
+5 6.492667 87435.37</code></pre>
 </div>
 </div>
 <ol start="2" type="i">
@@ -440,18 +440,18 @@ window.Quarto = {
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(d.pol<span class="sc">$</span>v.wasser)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 294.523</code></pre>
+<pre><code>[1] 293.774</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cor</span>(d.pol<span class="sc">$</span>v.wasser, d.pol<span class="sc">$</span>v.strom)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] -0.03360071</code></pre>
+<pre><code>[1] 0.07682321</code></pre>
 </div>
 </div>
 <p>Die beiden Möglichkeiten können wir kombinieren, um zum Beispiel den fünften Fall der Wasser-Variable im data-frame-Objekt d.pol aufzurufen:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>d.pol<span class="sc">$</span>v.wasser[<span class="dv">5</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 301.3168</code></pre>
+<pre><code>[1] 340.1163</code></pre>
 </div>
 </div>
 <p>Eine Positionsangabe ist ausreichend, weil die Variable eindimensional ist.</p>
@@ -462,19 +462,19 @@ window.Quarto = {
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Welche Fälle stammen aus dem Tessin?</span></span>
 <span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="fu">which</span>(d.mig<span class="sc">$</span>v.reg <span class="sc">==</span> <span class="st">"Tessin"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1]  9 43 45 57</code></pre>
+<pre><code>[1] 22 45 63 98</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Welche Fälle stammen aus dem Tessin und sind Frauen?</span></span>
 <span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="fu">which</span>(d.mig<span class="sc">$</span>v.reg <span class="sc">==</span> <span class="st">"Tessin"</span> <span class="sc">&amp;</span> d.mig<span class="sc">$</span>v.geschl <span class="sc">==</span> <span class="dv">2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 9</code></pre>
+<pre><code>[1] 45 98</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Welche Fälle im Datensatz sind Frauen oder Ausländer*innen</span></span>
 <span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a><span class="co"># und aus der tiefsten Einkommensklasse...</span></span>
 <span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a><span class="fu">which</span>((d.mig<span class="sc">$</span>v.geschl <span class="sc">==</span> <span class="dv">1</span> <span class="sc">|</span> d.mig<span class="sc">$</span>v.ch <span class="sc">==</span> <span class="dv">0</span>) <span class="sc">&amp;</span></span>
 <span id="cb35-4"><a href="#cb35-4" aria-hidden="true" tabindex="-1"></a>        d.mig<span class="sc">$</span>v.eink.kl <span class="sc">==</span> <span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 45 72 93</code></pre>
+<pre><code>[1]  9 35 39 50 95</code></pre>
 </div>
 </div>
 <p>R gibt die Position im Vektor aus. Damit wir den Inhalt an dieser Position sehen, müssen wir indizieren. Dadurch ist es möglich einen Teildatensatz mit Personen, die ein überdurchschnittliches Einkommen aufweisen, zu erstellen (<em>subsetting</em>):</p>
@@ -525,7 +525,7 @@ window.Quarto = {
 <span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(v.<span class="fl">1.</span>m)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-  164.1   170.3   174.7   175.4   179.1   190.4 </code></pre>
+  164.2   176.4   180.2   179.7   184.0   190.8 </code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(v.<span class="fl">1.</span>m)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
@@ -539,7 +539,7 @@ window.Quarto = {
 <span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(v.<span class="fl">1.</span>w)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-  160.8   163.6   166.8   166.3   169.5   169.9 </code></pre>
+  154.7   160.2   165.6   164.8   169.8   173.5 </code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb44"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(v.<span class="fl">1.</span>w)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
@@ -557,7 +557,7 @@ window.Quarto = {
 <span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(v.<span class="fl">2.</span>w)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-  149.3   161.7   166.0   165.9   170.2   184.7 </code></pre>
+  146.9   161.9   165.9   166.0   170.0   189.2 </code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb47"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb47-1"><a href="#cb47-1" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(v.<span class="fl">2.</span>w, <span class="at">breaks =</span> <span class="dv">100</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
@@ -574,7 +574,7 @@ window.Quarto = {
 <span id="cb48-2"><a href="#cb48-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(v.<span class="fl">3.</span>w)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-  138.2   162.0   166.0   166.0   170.0   193.8 </code></pre>
+  140.3   161.9   166.0   166.0   170.1   190.5 </code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb50"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="fu">hist</span>(v.<span class="fl">3.</span>w, <span class="at">breaks =</span> <span class="dv">100</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
@@ -669,9 +669,9 @@ blue   255</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a><span class="fu">rbind</span>(<span class="fu">summary</span>(v.<span class="fl">1.</span>w), <span class="fu">summary</span>(v.<span class="fl">2.</span>w), <span class="fu">summary</span>(v.<span class="fl">3.</span>w))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>         Min.  1st Qu.   Median     Mean  3rd Qu.     Max.
-[1,] 160.7751 163.5982 166.7733 166.3144 169.5062 169.9416
-[2,] 149.3285 161.6833 166.0481 165.9253 170.2182 184.7075
-[3,] 138.1502 161.9995 166.0119 166.0254 170.0437 193.8474</code></pre>
+[1,] 154.7044 160.2107 165.5690 164.7956 169.8038 173.5259
+[2,] 146.9087 161.9325 165.9361 166.0334 170.0392 189.1832
+[3,] 140.3141 161.9092 165.9740 165.9890 170.0508 190.5455</code></pre>
 </div>
 </div>
 <p>Wir sehen in der obenstehenden Tabelle, dass der Durchschnitt (Mean) deutlich variiert. Wir haben unterschiedlich viele Zahlen aus der theoretischen Normalverteilung mit den Parametern Mittelwert (166) und Standardabweichung (6) gezogen. In der Tendenz kommt der empirische Mittelwert (in der obenstehenden Tabelle) mit zunehmender Fallzahl näher am theoretischen Mittelwert (Parameter der Verteilung) zuliegen.</p>
@@ -723,25 +723,25 @@ blue   255</code></pre>
 <span id="cb64-23"><a href="#cb64-23" aria-hidden="true" tabindex="-1"></a><span class="co"># erste fünf Fälle anzeigen</span></span>
 <span id="cb64-24"><a href="#cb64-24" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(d.pol)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>  v.id    v.pol  v.strom v.wasser   v.eink v.wohn
-1    1 2.870839 8017.423 348.1283 83313.88  stadt
-2    2 4.515756 6815.066 262.2237 64149.92  stadt
-3    3 2.901171 7630.834 281.3583 96602.51  stadt
-4    4 8.906426 7694.629 311.1953 93390.96  stadt
-5    5 8.842504 6731.191 321.7021 78399.42  stadt
-6    6 8.097875 7249.844 297.5557 78504.33  stadt</code></pre>
+<pre><code>  v.id    v.pol  v.strom v.wasser    v.eink v.wohn
+1    1 1.841631 6542.262 272.3304 106564.98  stadt
+2    2 1.261751 8075.022 276.3710  75137.26  stadt
+3    3 3.725144 7162.377 275.9278  87124.61  stadt
+4    4 8.054688 7178.141 269.0114 101588.29  stadt
+5    5 2.425677 7412.496 341.6195 103671.85  stadt
+6    6 8.136093 7250.926 309.4398  85463.86  stadt</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb66"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a><span class="co"># v.pol runden (-&gt; neue Variable)</span></span>
 <span id="cb66-2"><a href="#cb66-2" aria-hidden="true" tabindex="-1"></a>d.pol<span class="sc">$</span>pol.r <span class="ot">&lt;-</span> <span class="fu">round</span>(d.pol<span class="sc">$</span>v.pol)</span>
 <span id="cb66-3"><a href="#cb66-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(d.pol)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>  v.id    v.pol  v.strom v.wasser   v.eink v.wohn pol.r
-1    1 2.870839 8017.423 348.1283 83313.88  stadt     3
-2    2 4.515756 6815.066 262.2237 64149.92  stadt     5
-3    3 2.901171 7630.834 281.3583 96602.51  stadt     3
-4    4 8.906426 7694.629 311.1953 93390.96  stadt     9
-5    5 8.842504 6731.191 321.7021 78399.42  stadt     9
-6    6 8.097875 7249.844 297.5557 78504.33  stadt     8</code></pre>
+<pre><code>  v.id    v.pol  v.strom v.wasser    v.eink v.wohn pol.r
+1    1 1.841631 6542.262 272.3304 106564.98  stadt     2
+2    2 1.261751 8075.022 276.3710  75137.26  stadt     1
+3    3 3.725144 7162.377 275.9278  87124.61  stadt     4
+4    4 8.054688 7178.141 269.0114 101588.29  stadt     8
+5    5 2.425677 7412.496 341.6195 103671.85  stadt     2
+6    6 8.136093 7250.926 309.4398  85463.86  stadt     8</code></pre>
 </div>
 </div>
 <div class="cell">
@@ -780,16 +780,16 @@ blue   255</code></pre>
 <span id="cb68-33"><a href="#cb68-33" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(d.mig, <span class="at">n =</span> <span class="dv">10</span>) <span class="co"># die ersten 10 Fälle anzeigen</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>   v.geschl v.bild v.ch    v.eink  v.alter             v.reg
-1         1      4    1  85884.28 18.56215            Zürich
-2         1      1    0  83558.34 21.97467  Région Lemanique
-3         2      2    1  77690.04 47.21624 Espace Mittelland
-4         2      3    1  87957.10 59.88267            Tessin
-5         1      3    0 100539.26 25.76244 Espace Mittelland
-6         1      4    0  83671.56 37.84567   Nordwestschweiz
-7         2      4    0  71334.99 63.01113            Zürich
-8         1      1    1 105258.04 38.90089 Espace Mittelland
-9         1      2    1  96809.54 29.44567 Espace Mittelland
-10        1      3    0 102024.84 52.51183            Zürich</code></pre>
+1         2      2    1  72139.89 58.03383 Espace Mittelland
+2         1      3    0  89809.90 55.48792    Zentralschweiz
+3         2      4    1  66611.34 49.39918   Nordwestschweiz
+4         1      4    0  84484.06 46.16551              &lt;NA&gt;
+5         1      4    1  87671.96 28.29641    Zentralschweiz
+6         2      3    1  81333.52 31.89536   Nordwestschweiz
+7        NA      4    0  79061.56 36.72673  Région Lemanique
+8         1      3    1  68875.17 20.71916        Ostschweiz
+9         3      3    1 101395.02 58.51250            Zürich
+10        2      1    1  83651.34 29.88248    Zentralschweiz</code></pre>
 </div>
 </div>
 <ol start="3" type="1">
@@ -806,8 +806,8 @@ blue   255</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb72"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb72-1"><a href="#cb72-1" aria-hidden="true" tabindex="-1"></a>d.mig[<span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">3</span>), <span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">4</span>)]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>  v.bild   v.eink
-2      1 83558.34
-3      2 77690.04</code></pre>
+2      3 89809.90
+3      4 66611.34</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb74"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb74-1"><a href="#cb74-1" aria-hidden="true" tabindex="-1"></a>d.mig[<span class="dv">101</span>, <span class="dv">6</span>] <span class="co"># liegt ausserhalb der vorhandenen Dimensionen</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -868,12 +868,12 @@ blue   255</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb84"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb84-1"><a href="#cb84-1" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(d.mig)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>'data.frame':   100 obs. of  6 variables:
- $ v.geschl: num  1 1 2 2 1 1 2 1 1 1 ...
- $ v.bild  : num  4 1 2 3 3 4 4 1 2 3 ...
- $ v.ch    : num  1 0 1 1 0 0 0 1 1 0 ...
- $ v.ch.neu: num  85884 83558 77690 87957 100539 ...
- $ v.alter : num  18.6 22 47.2 59.9 25.8 ...
- $ v.reg   : chr  "Zürich" "Région Lemanique" "Espace Mittelland" "Tessin" ...</code></pre>
+ $ v.geschl: num  2 1 2 1 1 2 NA 1 3 2 ...
+ $ v.bild  : num  2 3 4 4 4 3 4 3 3 1 ...
+ $ v.ch    : num  1 0 1 0 1 1 0 1 1 1 ...
+ $ v.ch.neu: num  72140 89810 66611 84484 87672 ...
+ $ v.alter : num  58 55.5 49.4 46.2 28.3 ...
+ $ v.reg   : chr  "Espace Mittelland" "Zentralschweiz" "Nordwestschweiz" NA ...</code></pre>
 </div>
 </div>
 <p>Die Funktion <code>str()</code> gibt die Struktur des Datensatzes und die enthaltenen Elemente (hier Variablen des Datensatzes) aus. Machen die Datenarten Sinn? Nein, denn die Durchschnitt von v.geschl, v.bild, v.eink.kl und v.ch zu berechnen machen keinen Sinn! Wir müssen dringend umkodieren (wir nutzen erstmal <code>as.character()</code>, wir werden im Verlauf des Seminars aber noch eine weitere Möglichkeit kennenlernen):</p>
@@ -895,19 +895,19 @@ blue   255</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb89"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb89-1"><a href="#cb89-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(d.mig)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>      v.geschl         v.bild           v.ch        v.ch.neu     
- Length   :100   Length   :100   Length   :100   Min.   : 49071  
- N.unique :  3   N.unique :  4   N.unique :  2   1st Qu.: 77164  
- N.blank  :  0   N.blank  :  0   N.blank  :  0   Median : 86504  
- Min.nchar:  1   Min.nchar:  1   Min.nchar:  1   Mean   : 86423  
- Max.nchar:  1   Max.nchar:  1   Max.nchar:  1   3rd Qu.: 97692  
- NAs      :  5   NAs      :  3                   Max.   :130304  
+ Length   :100   Length   :100   Length   :100   Min.   : 43444  
+ N.unique :  3   N.unique :  4   N.unique :  2   1st Qu.: 75797  
+ N.blank  :  0   N.blank  :  0   N.blank  :  0   Median : 85978  
+ Min.nchar:  1   Min.nchar:  1   Min.nchar:  1   Mean   : 85244  
+ Max.nchar:  1   Max.nchar:  1   Max.nchar:  1   3rd Qu.: 96166  
+ NAs      :  5   NAs      :  3                   Max.   :119448  
     v.alter            v.reg    
- Min.   :18.12   Length   :100  
- 1st Qu.:28.60   N.unique :  7  
- Median :41.76   N.blank  :  0  
+ Min.   :18.20   Length   :100  
+ 1st Qu.:31.23   N.unique :  7  
+ Median :42.45   N.blank  :  0  
  Mean   :41.42   Min.nchar:  6  
- 3rd Qu.:55.78   Max.nchar: 17  
- Max.   :64.16   NAs      :  4  </code></pre>
+ 3rd Qu.:50.91   Max.nchar: 17  
+ Max.   :62.88   NAs      :  4  </code></pre>
 </div>
 </div>
 <p>Die Funktion gibt für jede Variable eine Zusammenfassung aus. Sie berechnet für jede metrische Variable den Mittelwert, sowie die Lage- und Streuungsmasse. Bei Character-Daten wird die Klasse ausgegeben. Zudem wird die Anzahl fehlender Werte (<code>NA</code>) angezeigt, falls welche vorhanden sind.</p>
@@ -974,14 +974,14 @@ blue   255</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb100"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb100-1"><a href="#cb100-1" aria-hidden="true" tabindex="-1"></a><span class="fu">which</span>(d.mig<span class="sc">$</span>v.geschl <span class="sc">==</span> <span class="st">"3"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 33 85 94</code></pre>
+<pre><code>[1]  9 43 69</code></pre>
 </div>
 </div>
 <p>Noch spezieller könnten diese Fälle sein, wenn sie zum Beispiel ein ausgeprägt hohes oder tiefes Bildungsniveau aufweisen:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb102"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb102-1"><a href="#cb102-1" aria-hidden="true" tabindex="-1"></a><span class="fu">which</span>(d.mig<span class="sc">$</span>v.geschl <span class="sc">==</span> <span class="st">"3"</span> <span class="sc">&amp;</span> (d.mig<span class="sc">$</span>v.bild <span class="sc">==</span> <span class="st">"1"</span> <span class="sc">|</span> d.mig<span class="sc">$</span>v.bild <span class="sc">==</span> <span class="st">"4"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 85</code></pre>
+<pre><code>integer(0)</code></pre>
 </div>
 </div>
 <p>Da noch keine Fälle vorhanden sind, fügen wir beim ersten Fall mit Geschlechtsausprägung “3” ein besonders hohes Bildungsniveau hinzu und prüfen, ob nun ein Fall vorhanden ist, der beide Bedingungen erfüllt.</p>
@@ -989,7 +989,7 @@ blue   255</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb104"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb104-1"><a href="#cb104-1" aria-hidden="true" tabindex="-1"></a>d.mig<span class="sc">$</span>v.bild[<span class="fu">which</span>(d.mig<span class="sc">$</span>v.geschl <span class="sc">==</span> <span class="st">"3"</span>)[<span class="dv">1</span>]] <span class="ot">&lt;-</span> <span class="st">"4"</span></span>
 <span id="cb104-2"><a href="#cb104-2" aria-hidden="true" tabindex="-1"></a><span class="fu">which</span>(d.mig<span class="sc">$</span>v.geschl <span class="sc">==</span> <span class="st">"3"</span> <span class="sc">&amp;</span> (d.mig<span class="sc">$</span>v.bild <span class="sc">==</span> <span class="st">"1"</span> <span class="sc">|</span> d.mig<span class="sc">$</span>v.bild <span class="sc">==</span> <span class="st">"4"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 33 85</code></pre>
+<pre><code>[1] 9</code></pre>
 </div>
 </div>
 <ol start="6" type="1">
@@ -1031,19 +1031,19 @@ blue   255</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb107"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb107-1"><a href="#cb107-1" aria-hidden="true" tabindex="-1"></a><span class="co"># </span></span>
 <span id="cb107-2"><a href="#cb107-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(d.tdf.t<span class="fl">.1</span><span class="sc">$</span>alter) <span class="co"># Alter an Unilu: zufällig</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 52.16016</code></pre>
+<pre><code>[1] 49.68733</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb109"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb109-1"><a href="#cb109-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(d.tdf.t.<span class="fl">2.</span>c<span class="sc">$</span>alter) <span class="co"># Alter andere Universitäten: zufällig</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 49.58675</code></pre>
+<pre><code>[1] 45.22886</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb111"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb111-1"><a href="#cb111-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(d.tdf.t<span class="fl">.3</span><span class="sc">$</span>alter) <span class="co"># sollte tendenziell höher liegen als in d.tdf.t.4, aber zwei Bedingungen</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 70.04816</code></pre>
+<pre><code>[1] 72.53652</code></pre>
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb113"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb113-1"><a href="#cb113-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(d.tdf.t<span class="fl">.4</span><span class="sc">$</span>alter)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 44.79914</code></pre>
+<pre><code>[1] 42.17334</code></pre>
 </div>
 </div>
 <ol start="6" type="1">
@@ -1052,7 +1052,7 @@ blue   255</code></pre>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb115"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb115-1"><a href="#cb115-1" aria-hidden="true" tabindex="-1"></a> <span class="fu">mean</span>(dat.tdf<span class="sc">$</span>alter[dat.tdf<span class="sc">$</span>univ <span class="sc">==</span> <span class="st">"unilu"</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 52.16016</code></pre>
+<pre><code>[1] 49.68733</code></pre>
 </div>
 </div>
 
